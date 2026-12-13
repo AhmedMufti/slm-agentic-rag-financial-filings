@@ -1,0 +1,11 @@
+model,pipeline,n,llama_faithfulness,llama_answer_relevance,llama_context_precision,llama_context_recall,qwen_faithfulness,qwen_answer_relevance,qwen_context_precision,qwen_context_recall
+ceiling_gpt_oss,agentic,150,0.5573,0.917,0.6705,0.6533,0.5413,0.839,0.6533,0.6095
+ceiling_gpt_oss,naive,149,0.8369,0.9597,0.6554,0.6393,0.8765,0.9134,0.7983,0.7201
+llama3_1_8b,agentic,150,0.11,0.1607,0.522,0.494,0.396,0.1227,0.611,0.5783
+llama3_1_8b,naive,150,0.6153,0.8333,0.6473,0.6547,0.6971,0.7738,0.7683,0.7145
+phi4_mini,agentic,150,0.5273,0.8473,0.6333,0.6033,0.5047,0.626,0.6757,0.5937
+phi4_mini,naive,150,0.6833,0.904,0.6427,0.622,0.7135,0.7925,0.7623,0.6768
+qwen3_1_7b,agentic,150,0.2013,0.4363,0.292,0.2853,0.4633,0.336,0.3793,0.2947
+qwen3_1_7b,naive,150,0.6727,0.7907,0.6783,0.6907,0.6927,0.7203,0.795,0.7203
+smollm3_3b,agentic,150,0.3253,0.7147,0.5169,0.4793,0.411,0.6127,0.566,0.4583
+smollm3_3b,naive,150,0.5517,0.8342,0.6436,0.6396,0.6008,0.6935,0.7457,0.6758

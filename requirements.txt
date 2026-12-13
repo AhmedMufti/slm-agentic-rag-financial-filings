@@ -1,0 +1,6 @@
+# Analysis scripts (analysis/): plain Python 3.11, no GPU needed
+numpy
+matplotlib
+openpyxl
+# modal_app.py also needs the Modal client (imported by some analysis scripts):
+modal

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: >-
+  Small language models in agentic RAG over financial filings
+message: >-
+  If you use this code or data, please cite the associated manuscript once it is available.
+type: software
+authors:
+  - given-names: Muhammad Ahmed
+    family-names: Mufti
+    affiliation: >-
+      School of Electrical Engineering and Computer Science, NUST, Pakistan
+keywords:
+  - retrieval-augmented generation
+  - small language models
+  - agentic RAG
+  - ReAct
+  - FinanceBench
+  - LLM-as-judge

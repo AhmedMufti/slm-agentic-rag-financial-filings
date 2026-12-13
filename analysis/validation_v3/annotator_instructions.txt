@@ -1,0 +1,49 @@
+ANNOTATION TASK: CHECKING ANSWERS ABOUT COMPANY FILINGS
+Thank you for helping. You do not need a finance background. Expect roughly 4 to 6 hours for 102 items; you can stop and resume.
+
+WHAT THIS IS
+A language model was asked questions about annual reports (SEC filings of US companies). For each of 102 items you will see the question, the correct ("gold") answer, the model's answer, and up to four excerpts from the filing that the model may have been shown. You label whether the answer is right, what kind of mistake it is, and whether the excerpts contain what is needed.
+
+RULES THAT KEEP THE LABELS INDEPENDENT (please follow strictly)
+1. Work alone. Do not discuss the items with anyone, including the people who gave you this file.
+2. Do not use any AI tool (ChatGPT, Claude, Copilot etc.) and do not search the web for the companies or figures. Use only what is on the page. A calculator or spreadsheet for arithmetic is fine.
+3. Do not try to guess which model wrote an answer, and do not use outside knowledge of the company.
+4. Label every item. If unsure, give your best label and set confidence to low.
+
+HOW TO USE THE WORKBOOK
+Sheet "Items": one row per item. Grey columns are read-only information; yellow columns are yours (each has a drop-down).
+Sheet "Excerpts": the filing excerpts. Filter column A by the row_id (for example V001) to see that item's excerpts. Read each excerpt fully; a table row can sit near the end.
+Sheet "About you": a few private details and any feedback.
+Save the file regularly and send it back when finished.
+
+LABEL 1: CORRECT. Does the model's final answer match the gold answer?
+yes: it states the same fact or figure as the gold answer. Numbers match if they agree within 1% after unit conversion (billions vs millions, percent vs fraction). Different wording, extra detail and shown workings are fine. If the gold has several parts, all must be present.
+no: it is wrong, incomplete, evasive, or says the answer is unavailable.
+ambiguous_gold: the gold answer itself looks wrong or cannot fairly be applied. Use sparingly.
+Model answers may contain an "ANSWER:" prefix or reasoning inside <think> ... </think> tags; these are formatting, not clues. Judge the FINAL answer. If the reasoning contains a correct number but the final answer states a different one, the final answer counts. If the answer is cut off or never reaches a conclusion, it is "no".
+
+LABEL 2: ERROR TYPE. Only if correct is "no"; otherwise choose "none".
+numerical_error: right inputs, but arithmetic, rounding, sign, unit or scale is wrong.
+wrong_entity: right kind of answer about the wrong company, period, segment or metric.
+incomplete: correct as far as it goes, but only part of a multi-part answer.
+false_abstention: the model says the information is unavailable or declines, although the excerpts DO contain what is needed.
+honest_abstention: the model says the information is unavailable, and the excerpts really do not contain it.
+unsupported_claim: the model asserts a figure or fact that the excerpts contradict or do not support, including a plausible-looking guess.
+
+LABEL 3: EVIDENCE IN EXCERPTS. Asked for EVERY item, right or wrong.
+Looking only at the excerpts: do they contain the information needed to answer the question, including every input for any calculation?
+yes: everything needed is present.
+partly: some of what is needed is present, not all.
+no: none of what is needed is present.
+Answer this independently of whether the model was correct. A model can be right with no supporting excerpts (from memory) and wrong with every supporting excerpt in view.
+
+ALSO GIVE
+confidence: high, medium or low for your overall labelling of the item.
+note: one short sentence, only if the item was hard.
+
+SHORT GLOSSARY (only if you need it)
+10-K: a company's annual report to the US securities regulator. FY2022: fiscal year 2022. Revenue or net sales: money from selling goods or services. Net income: profit after all costs and taxes. Gross margin: (revenue minus cost of goods sold) divided by revenue. Operating margin: operating income divided by revenue. Inventory turnover: cost of goods sold divided by average inventory. Capital expenditure (capex): money spent on property and equipment. In tables, numbers in parentheses are negative; "in millions" at the top applies to the whole table.
+
+A SYNTHETIC EXAMPLE (not from the data)
+Question: What was Acme Corp's revenue in FY2021? Gold: $4.2 billion. Model answer: "Acme's revenue was $4,200 million." Excerpts show a revenue line of 4,200 (in millions).
+Labels: correct = yes (same figure, units converted); error type = none; evidence in excerpts = yes.

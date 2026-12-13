@@ -1,0 +1,11 @@
+model,pipeline,n,mean_latency_s,mean_input_tokens,mean_output_tokens,mean_agent_iterations
+ceiling_gpt_oss,agentic,150,,,,1.73
+ceiling_gpt_oss,naive,149,0.782,3919.7,217.5,
+llama3_1_8b,agentic,150,,,,2.96
+llama3_1_8b,naive,150,22.234,3896.6,345.5,
+phi4_mini,agentic,150,,,,1.89
+phi4_mini,naive,150,5.371,3850.2,138.9,
+qwen3_1_7b,agentic,150,,,,2.03
+qwen3_1_7b,naive,150,11.572,4342.7,668.0,
+smollm3_3b,agentic,150,,,,1.57
+smollm3_3b,naive,150,7.078,3905.6,231.0,

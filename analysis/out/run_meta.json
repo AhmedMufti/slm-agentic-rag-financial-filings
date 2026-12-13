@@ -1,0 +1,16 @@
+{
+  "n_cells_with_results": 1499,
+  "n_overflow_pseudo_added": 0,
+  "groups": [
+    "ceiling_gpt_oss__naive",
+    "ceiling_gpt_oss__agentic",
+    "llama3_1_8b__naive",
+    "llama3_1_8b__agentic",
+    "phi4_mini__naive",
+    "phi4_mini__agentic",
+    "qwen3_1_7b__naive",
+    "qwen3_1_7b__agentic",
+    "smollm3_3b__naive",
+    "smollm3_3b__agentic"
+  ]
+}
